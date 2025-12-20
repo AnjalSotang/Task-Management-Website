@@ -1,5 +1,5 @@
 import React from "react";
-import MainLayout from "../../../layout/MainLayout";
+import MainLayout from "../../layout/MainLayout";
 import HeroSection from "./components/HeroSection";
 import FeatureSection from "./components/FeatureSection";
 import Benefits from "./components/Benefits";

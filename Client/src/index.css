@@ -3,15 +3,32 @@
 /* =========================
    CUSTOM THEME (ONE BLOCK ONLY)
 ========================= */
+:root {
+  --brand-bg: #FFFFFF;
+  --brand-surface: #F8FAFC;
+  --brand-text: #0F172A;
+  --brand-text-muted: #64748B;
+  --brand-border: #E2E8F0;
+  --brand-primary: #2563EB;
+}
+
+.dark {
+  --brand-bg: #0C2034;
+  --brand-surface: #112B46;
+  --brand-text: #F8FAFC;
+  --brand-text-muted: #94A3B8;
+  --brand-border: #1E293B;
+  --brand-primary: #3B82F6;
+}
+
 @theme {
-  /* Colors */
-  --color-brand-light: #112B46;
-  --color-brand: var(--color-blue-600);
-  --color-brand-dark: #0C2034;
-  --color-primary-bg: #F3F4F6;
-  --color-card-bg: #FFFFFF;
-  --color-text-primary: #F8FAFC;
-  --color-text-secondary: #6B7280;
+  /* Colors mapped to variables */
+  --color-brand-dark: var(--brand-bg);
+  --color-brand-light: var(--brand-surface);
+  --color-text-primary: var(--brand-text);
+  --color-text-secondary: var(--brand-text-muted);
+  --color-brand: var(--brand-primary);
+  --color-brand-border: var(--brand-border);
 
   /* Animations */
   @keyframes slide-left {

@@ -15,23 +15,23 @@ import { Link } from 'react-router-dom';
 
 const Resources = () => {
   return (
-      <div className="fixed z-50 w-full bg-brand-light">
-            <div className="grid grid-cols-4 max-w-6xl mx-auto relative z-50 bg-brand-light overflow-visible">
+      <div className="fixed z-50 w-full bg-brand-dark transition-colors duration-300">
+            <div className="grid grid-cols-4 max-w-6xl mx-auto relative z-50 bg-brand-dark overflow-visible">
               <div className="flex flex-col px-6 py-7 space-y-4">
-                <h2 className="text-black ml-3 text-sm font-bold">Product</h2>
+                <h2 className="text-text-primary ml-3 text-sm font-bold">Product</h2>
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/login"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <CiLogin className="text-2xl" />
+                  <CiLogin className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Login
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Simple project management for teams
                     </p>
                   </div>
@@ -39,17 +39,17 @@ const Resources = () => {
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/signup"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <RiLoginBoxLine className="text-2xl" />
+                  <RiLoginBoxLine className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Sign Up
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Start free trial today
                     </p>
                   </div>
@@ -57,17 +57,17 @@ const Resources = () => {
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/contact"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <MdOutlineContactPhone className="text-2xl" />
+                  <MdOutlineContactPhone className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Contact
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Get in touch with our team
                     </p>
                   </div>
@@ -75,17 +75,17 @@ const Resources = () => {
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/request-demo"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <FaArrowsToEye className="text-2xl" />
+                  <FaArrowsToEye className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Demo
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Watch product walkthrough
                     </p>
                   </div>
@@ -93,74 +93,74 @@ const Resources = () => {
               </div>
 
               <div className="flex flex-col px-6 py-7 space-y-4 ">
-                <h2 className="text-black ml-3 text-sm font-bold">Company</h2>
+                <h2 className="text-text-primary ml-3 text-sm font-bold">Company</h2>
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/about"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <GiMirrorMirror className="text-2xl" />
+                  <GiMirrorMirror className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       About
                     </h2>
-                    <p className="text-xs text-gray-500">Learn our story</p>
+                    <p className="text-xs text-text-secondary">Learn our story</p>
                   </div>
                 </Link>
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/careers"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <TbChartCircles className="text-2xl" />
+                  <TbChartCircles className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Careers
                     </h2>
-                    <p className="text-xs text-gray-500">Join our team</p>
+                    <p className="text-xs text-text-secondary">Join our team</p>
                   </div>
                 </Link>
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/help"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <BsQuestionSquare className="text-2xl" />
+                  <BsQuestionSquare className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Help
                     </h2>
-                    <p className="text-xs text-gray-500">Support center</p>
+                    <p className="text-xs text-text-secondary">Support center</p>
                   </div>
                 </Link>
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/blog"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <CiSearch className="text-2xl" />
+                  <CiSearch className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Blog
                     </h2>
-                    <p className="text-xs text-gray-500">Latest insights </p>
+                    <p className="text-xs text-text-secondary">Latest insights </p>
                   </div>
                 </Link>
               </div>
 
               <div className="flex flex-col px-6 py-7 space-y-4  ">
-                <h2 className="text-black ml-3 text-sm font-bold">
+                <h2 className="text-text-primary ml-3 text-sm font-bold">
                   Latest From Blog
                 </h2>
                 <Link
@@ -169,13 +169,13 @@ const Resources = () => {
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <RiLayout5Line className="text-2xl" />
+                  <RiLayout5Line className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Features
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Explore what CollabSpace offers
                     </p>
                   </div>
@@ -183,17 +183,17 @@ const Resources = () => {
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/pricing"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <RiLayout5Line className="text-2xl" />
+                  <RiLayout5Line className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Pricing
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Plans built for teams of all sizes{" "}
                     </p>
                   </div>
@@ -201,17 +201,17 @@ const Resources = () => {
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/blog"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <RiLayout5Line className="text-2xl" />
+                  <RiLayout5Line className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Blog
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Insights and tips for better collaboration{" "}
                     </p>
                   </div>
@@ -219,17 +219,17 @@ const Resources = () => {
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/contact"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex gap-4 p-3 rounded-lg hover:bg-brand-light transition-colors"
                 >
-                  <RiLayout5Line className="text-2xl" />
+                  <RiLayout5Line className="text-2xl text-brand" />
 
                   <div className="flex flex-col">
-                    <h2 className="text-sm font-semibold text-gray-900">
+                    <h2 className="text-sm font-semibold text-text-primary">
                       Contact{" "}
                     </h2>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-text-secondary">
                       Get in touch with our team{" "}
                     </p>
                   </div>
@@ -237,7 +237,7 @@ const Resources = () => {
               </div>
 
               <div className="absolute top-0 left-[calc(85%-100px)] w-[600px] flex flex-col px-6 py-7 space-y-4 z-50 bg-brand-dark">
-                <h2 className="text-black ml-3 text-sm font-bold">
+                <h2 className="text-text-primary ml-3 text-sm font-bold">
                   Latest from our blog
                 </h2>
                 {/* Image container */}
@@ -249,31 +249,31 @@ const Resources = () => {
                   />
                 </div>
                 <div className="flex flex-col gap-2 pl-3">
-                  <h2 className="text-md font-semibold text-gray-900">
+                  <h2 className="text-md font-semibold text-text-primary">
                     Streamline your workflow{" "}
                   </h2>
-                  <p className="text-xs text-gray-500">
+                  <p className="text-xs text-text-secondary">
                     Discover productivity tips for modern teams{" "}
                   </p>
                 </div>
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/blog/1"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="underline text-md  pl-3 text-gray-900"
+                  className="underline text-md  pl-3 text-text-primary"
                 >
                   Read More
                 </Link>
 
                 <Link
                   preventScrollReset={true}
-                  to="/"
+                  to="/articles"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center text-md font-semibold text-gray-900 gap-2 p-3"
+                  className="flex items-center text-md font-semibold text-text-primary gap-2 p-3 group transition-colors hover:text-brand"
                 >
                   See Articles
-                  <IoIosArrowForward className="text-xl" />
+                  <IoIosArrowForward className="text-xl transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>
             </div>

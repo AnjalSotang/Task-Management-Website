@@ -2,10 +2,32 @@ import React, { lazy, Suspense } from "react";
 import { ErrorBoundary } from "react-error-boundary";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Loading from "./components/Loading";
+import { ThemeProvider } from "./context/ThemeContext";
 
 // Lazy load pages
-const HomePage = lazy(() => import("./pages/User/Marketing/HomePage"));
-const NotFoundPage = lazy(() => import("./pages/User/NotFoundPage"));
+const HomePage = lazy(() => import("./pages/Marketing/HomePage"));
+const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
+const Login = lazy(() => import("./auth/Login"));
+const Signup = lazy(() => import("./auth/Signup"));
+const OTPVerify = lazy(() => import("./auth/OTPVerify"));
+const AccountSetup = lazy(() => import("./auth/AccountSetup"));
+const About = lazy(() => import("./pages/Marketing/About"));
+const Contact = lazy(() => import("./pages/Marketing/Contact"));
+const Blog = lazy(() => import("./pages/Marketing/Blog"));
+const Careers = lazy(() => import("./pages/Marketing/Careers"));
+const PricingPage = lazy(() => import("./pages/Marketing/PricingPage"));
+const Solutions = lazy(() => import("./pages/Marketing/Solutions"));
+const Help = lazy(() => import("./pages/Marketing/Help"));
+const BlogDetail = lazy(() => import("./pages/Marketing/BlogDetail"));
+const SolutionDetail = lazy(() => import("./pages/Marketing/SolutionDetail"));
+const ApplyNow = lazy(() => import("./pages/Marketing/ApplyNow"));
+const HelpGuides = lazy(() => import("./pages/Marketing/HelpGuides"));
+const Changelog = lazy(() => import("./pages/Marketing/Changelog"));
+const SupportTicket = lazy(() => import("./pages/Marketing/SupportTicket"));
+const GuideDetail = lazy(() => import("./pages/Marketing/GuideDetail"));
+const Articles = lazy(() => import("./pages/Marketing/Articles"));
+const Features = lazy(() => import("./pages/Marketing/Features"));
+const RequestDemo = lazy(() => import("./pages/Marketing/RequestDemo"));
 
 
 
@@ -24,6 +46,90 @@ const router = createBrowserRouter([
     element: withSuspense(HomePage, <Loading/>),
   },
   {
+    path: "/login",
+    element: withSuspense(Login, <Loading/>),
+  },
+  {
+    path: "/signup",
+    element: withSuspense(Signup, <Loading/>),
+  },
+  {
+    path: "/verify-email",
+    element: withSuspense(OTPVerify, <Loading/>),
+  },
+  {
+    path: "/setup-account",
+    element: withSuspense(AccountSetup, <Loading/>),
+  },
+  {
+    path: "/about",
+    element: withSuspense(About, <Loading/>),
+  },
+  {
+    path: "/contact",
+    element: withSuspense(Contact, <Loading/>),
+  },
+  {
+    path: "/blog",
+    element: withSuspense(Blog, <Loading/>),
+  },
+  {
+    path: "/careers",
+    element: withSuspense(Careers, <Loading/>),
+  },
+  {
+    path: "/pricing",
+    element: withSuspense(PricingPage, <Loading/>),
+  },
+  {
+    path: "/features",
+    element: withSuspense(Features, <Loading/>),
+  },
+  {
+    path: "/solutions",
+    element: withSuspense(Solutions, <Loading/>),
+  },
+  {
+    path: "/help",
+    element: withSuspense(Help, <Loading/>),
+  },
+  {
+    path: "/help/guides",
+    element: withSuspense(HelpGuides, <Loading/>),
+  },
+  {
+    path: "/help/guides/:slug",
+    element: withSuspense(GuideDetail, <Loading/>),
+  },
+  {
+    path: "/help/changelog",
+    element: withSuspense(Changelog, <Loading/>),
+  },
+  {
+    path: "/help/ticket",
+    element: withSuspense(SupportTicket, <Loading/>),
+  },
+  {
+    path: "/blog/:id",
+    element: withSuspense(BlogDetail, <Loading/>),
+  },
+  {
+    path: "/solutions/:slug",
+    element: withSuspense(SolutionDetail, <Loading/>),
+  },
+  {
+    path: "/apply",
+    element: withSuspense(ApplyNow, <Loading/>),
+  },
+  {
+    path: "/articles",
+    element: withSuspense(Articles, <Loading/>),
+  },
+  {
+    path: "/request-demo",
+    element: withSuspense(RequestDemo, <Loading/>),
+  },
+  {
     path: "*",
     element: withSuspense(NotFoundPage, <div>Page not found...</div>),
   },
@@ -31,9 +137,11 @@ const router = createBrowserRouter([
 
 function App() {
   return (
-    <ErrorBoundary fallback={<div>Something went wrong</div>}>
-      <RouterProvider router={router} />
-    </ErrorBoundary>
+    <ThemeProvider>
+      <ErrorBoundary fallback={<div>Something went wrong</div>}>
+        <RouterProvider router={router} />
+      </ErrorBoundary>
+    </ThemeProvider>
   );
 }
 
